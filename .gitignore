@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+gradle.properties
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
